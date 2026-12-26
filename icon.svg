@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="96" fill="#E3F2FD"/>
+<rect x="40" y="40" width="432" height="432" rx="68" fill="#ffffff" stroke="#1e88e5" stroke-width="14"/>
+<path d="M40 400h432v16a56 56 0 0 1-56 56H96a56 56 0 0 1-56-56z" fill="#00897b"/>
+<rect x="100" y="88" width="92" height="92" rx="18" fill="#ffcdd2" stroke="#e53935" stroke-width="7"/>
+<rect x="210" y="88" width="92" height="92" rx="18" fill="#d6ecfd" stroke="#1e88e5" stroke-width="7"/>
+<rect x="320" y="88" width="92" height="92" rx="18" fill="#ffffff" stroke="#1e88e5" stroke-width="7"/>
+<rect x="100" y="190" width="92" height="92" rx="18" fill="#d6ecfd" stroke="#1e88e5" stroke-width="7"/>
+<rect x="210" y="190" width="92" height="92" rx="18" fill="#ffffff" stroke="#1e88e5" stroke-width="7"/>
+<rect x="320" y="190" width="92" height="92" rx="18" fill="#ffcdd2" stroke="#e53935" stroke-width="7"/>
+<rect x="100" y="292" width="92" height="92" rx="18" fill="#ffffff" stroke="#1e88e5" stroke-width="7"/>
+<rect x="210" y="292" width="92" height="92" rx="18" fill="#ffe0b2" stroke="#fb8c00" stroke-width="7"/>
+<rect x="320" y="292" width="92" height="92" rx="18" fill="#d6ecfd" stroke="#1e88e5" stroke-width="7"/>
+<g stroke="#b71c1c" stroke-width="6" stroke-linejoin="round">
+<path d="M118 162 V112 h56 v50 Z" fill="#e53935"/>
+<path d="M174 112 l14 -14 v50 l-14 14 Z" fill="#c62828"/>
+<path d="M118 112 l14 -14 h56 l-14 14 Z" fill="#ef9a9a"/>
+<path d="M338 264 V214 h56 v50 Z" fill="#e53935"/>
+<path d="M394 214 l14 -14 v50 l-14 14 Z" fill="#c62828"/>
+<path d="M338 214 l14 -14 h56 l-14 14 Z" fill="#ef9a9a"/>
+</g>
+<g stroke="#1e88e5" stroke-width="7" stroke-linecap="round">
+<path d="M256 300 v-14"/>
+<path d="M232 306 v-10"/>
+<path d="M280 306 v-10"/>
+</g>
+<g stroke="#bf360c" stroke-width="6" stroke-linejoin="round">
+<path d="M226 374 V316 h60 v58 Z" fill="#f57c00"/>
+<path d="M286 316 l20 -20 v58 l-20 20 Z" fill="#e65100"/>
+<path d="M226 316 l20 -20 h60 l-20 20 Z" fill="#ffb74d"/>
+</g>
+</svg>
